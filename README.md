@@ -1,4 +1,4 @@
-# Contdown Timer
+# Countdown Timer
 
 シンプルUIのカウントダウンタイマーアプリケーション
 
